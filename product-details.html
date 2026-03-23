@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRODUCT DETAILS | MAISON NOIRE</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@200;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-theme product-page">
+    <div class="page-transition" id="loader"></div>
+
+    <div class="menu-overlay" id="menuOverlay">
+        <div class="close-menu" id="closeMenu">
+            <i data-lucide="x"></i>
+        </div>
+        <nav class="overlay-nav">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="index.html#collection" class="nav-item">Collections</a>
+            <a href="index.html#arch" class="nav-item">The Archive</a>
+            <a href="index.html#edit" class="nav-item">Editorial</a>
+            <a href="index.html#sustainability" class="nav-item">Sustainability</a>
+        </nav>
+        <div class="menu-footer">
+            <span>INSTAGRAM</span> / <span>TWITTER</span> / <span>PARIS 2026</span>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">MAISON NOIRE</a >
+            <div class="nav-right">
+                <i data-lucide="search"></i>
+                <i data-lucide="shopping-bag"></i>
+                <div class="menu-trigger" id="openMenu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav> 
+    </header>
+
+    <main class="product-container">
+        <div class="product-gallery">
+            <div class="main-image">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=1200" alt="Product View" id="displayImg">
+                <div class="grain-overlay"></div>
+            </div>
+        </div>
+
+        <div class="product-details-content">
+            <div class="product-header">
+                <span class="category">THE ARCHIVE / SERIES 001</span>
+                <h1 id="prodName">DRAPED SILK GOWN</h1>
+                <p class="price" id="prodPrice">$1,200</p>
+            </div>
+
+            <div class="product-description">
+                <div class="desc-item">
+                    <label>The Concept</label>
+                    <p id="prodDesc">Hand-draped in our Paris atelier, this piece explores the fluidity of shadows. A silhouette that challenges structure through the medium of ultra-fine silk. Designed for the unseen moments.</p>
+                </div>
+                
+                <div class="desc-item">
+                    <label>Materials</label>
+                    <p>100% Raw Mulberry Silk. Sustainably sourced. Finished with hand-rolled edges.</p>
+                </div>
+            </div>
+
+            <div class="product-actions">
+                <div class="size-selector">
+                    <button class="size-btn">I</button>
+                    <button class="size-btn">II</button>
+                    <button class="size-btn">III</button>
+                </div>
+                <button class="add-to-cart">Add to Bag — Restricted Access</button>
+            </div>
+
+            <div class="editorial-footer">
+                <p>Limited Edition: 01 of 50</p>
+                <p>Origin: France</p>
+            </div>
+        </div>
+    </main>
+
+    <section class="related-products">
+        <div class="section-header">
+            <span class="label">Style With</span>
+            <h2>COMPLETE THE SILHOUETTE</h2>
+        </div>
+    
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1550639525-c97d455acf70?auto=format&fit=crop&q=80&w=800" alt="Sculpted Blazer">
+                </div>
+                <div class="product-info">
+                    <h3>SCULPTED BLAZER</h3>
+                    <span class="price">$850</span>
+                </div>
+            </div>
+    
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&q=80&w=800" alt="Void Boots">
+                </div>
+                <div class="product-info">
+                    <h3>VOID ANKLE BOOTS</h3>
+                    <span class="price">$640</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="underground-footer">
+        <div class="footer-top">
+            <div class="footer-col">
+                <span class="label">Access</span>
+                <div class="newsletter-wrapper">
+                    <input type="email" placeholder="ENTER THE VOID (EMAIL)">
+                    <button type="submit"><i data-lucide="arrow-right"></i></button>
+                </div>
+            </div>
+            <div class="footer-col links">
+                <div class="link-group">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Shipping</a>
+                </div>
+                <div class="link-group">
+                    <a href="#">Instagram</a>
+                    <a href="#">Archive</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <h1 class="giant-logo">MAISON NOIRE</h1>
+            <div class="copyright-bar">
+                <span>&copy; 2026 — ALL RIGHTS RESERVED</span>
+                <span>PARIS / MARRAKECH</span>
+                <span>BUILT IN THE SHADOWS</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-drawer">
+            <div class="cart-header">
+                <h3>YOUR SELECTIONS ( <span id="cart-count">0</span> )</h3>
+                <div class="close-cart" id="closeCart">
+                    <i data-lucide="x"></i>
+                </div>
+            </div>
+    
+            <div class="cart-items" id="cartItems">
+                <div class="empty-msg">THE VOID IS EMPTY.</div>
+            </div>
+    
+            <div class="cart-footer">
+                <div class="total-row">
+                    <span>Total</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+                <button class="checkout-btn">Proceed to Secure Checkout</button>
+                <p class="footer-note">Compimentary carbon-neutral shipping on all archive pieces.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="search-overlay" id="searchOverlay">
+        <div class="close-search" id="closeSearch">
+            <i data-lucide="x"></i>
+        </div>
+        <div class="search-container">
+            <span class="label">Query the Void</span>
+            <input type="text" id="searchInput" placeholder="SEARCH ARCHIVE..." autocomplete="off">
+            <div class="search-results" id="searchResults">
+                </div>
+        </div>
+        <div class="search-footer">
+            <span>PRESS ESC TO CLOSE</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

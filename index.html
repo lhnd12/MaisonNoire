@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAISON NOIRE | Underground</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@200;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="dark-theme">
+    <div class="page-transition" id="loader"></div>
+
+    <div class="menu-overlay" id="menuOverlay">
+        <div class="close-menu" id="closeMenu">
+            <i data-lucide="x"></i>
+        </div>
+        <nav class="overlay-nav">
+            <a href="#hero" class="nav-item">Home</a>
+            <a href="#arch" class="nav-item">The Archive</a>
+            <a href="#collection" class="nav-item">Collections</a>
+            <a href="#edit" class="nav-item">Editorial</a>
+            <a href="#sustainability" class="nav-item">Sustainability</a>
+        </nav>
+        <div class="menu-footer">
+            <span>INSTAGRAM</span> / <span>TWITTER</span> / <span>PARIS 2026</span>
+        </div>  
+    </div>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">MAISON NOIRE</a>
+            <div class="nav-right">
+                <i data-lucide="search"></i>
+                <i data-lucide="shopping-bag"></i>
+                <div class="menu-trigger" id="openMenu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <span class="reveal-text">Limited Edition 001</span>
+            <h1>NOIR <br> ETHEREAL.</h1>
+            <p>A symphony of darkness and structure. Designed for the unseen.</p>
+            <div class="cta-group">
+                <a href="#collection" class="btn-primary">View Collection</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="img-container">
+                <img src="https://images.pexels.com/photos/5556319/pexels-photo-5556319.jpeg" alt="Underground Fashion">
+                <div class="grain-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="archive-section" id="arch">
+        <div class="section-header">
+            <h2 class="reveal-text">THE ARCHIVE / 001</h2>
+            <p>Selected pieces from the void.</p>
+        </div>
+    
+        <div class="product-grid">
+            <div class="product-card tall">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&q=80&w=800" alt="Draped Silk">
+                    <div class="product-overlay">
+                        <span class="price">$1,200</span>
+                        <button class="add-btn">Discover</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>DRAPED SILK GOWN</h3>
+                    <span>Noire Series</span>
+                </div>
+            </div>
+    
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1550639525-c97d455acf70?auto=format&fit=crop&q=80&w=800" alt="Sculpted Blazer">
+                    <div class="product-overlay">
+                        <span class="price">$850</span>
+                        <button class="add-btn">Discover</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>SCULPTED BLAZER</h3>
+                    <span>Minimalist</span>
+                </div>
+            </div>
+    
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&q=80&w=800" alt="Void Boots">
+                    <div class="product-overlay">
+                        <span class="price">$640</span>
+                        <button class="add-btn">Discover</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h3>VOID ANKLE BOOTS</h3>
+                    <span>Accessories</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="partners-slider">
+        <div class="slider-label">Collaborative Universe</div>
+        <div class="logos-track">
+            <div class="logo-group">
+                <span class="brand-name">NIKE / ARC'TERYX</span>
+                <span class="brand-name">ADIDAS / Y-3</span>
+                <span class="brand-name">PUMA / SELECT</span>
+                <span class="brand-name">JORDAN / FLIGHT</span>
+                <span class="brand-name">NORTH FACE / SUMMIT</span>
+                <span class="brand-name">STONE ISLAND</span>
+            </div>
+            <div class="logo-group">
+                <span class="brand-name">NIKE / ARC'TERYX</span>
+                <span class="brand-name">ADIDAS / Y-3</span>
+                <span class="brand-name">PUMA / SELECT</span>
+                <span class="brand-name">JORDAN / FLIGHT</span>
+                <span class="brand-name">NORTH FACE / SUMMIT</span>
+                <span class="brand-name">STONE ISLAND</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection-capsule" id="collection">
+        <div class="capsule-header">
+            <span class="serial-number">V.002 / 2026</span>
+            <h2 class="capsule-title">SHADOW <br> & FORM</h2>
+        </div>
+    
+        <div class="capsule-wrapper">
+            <div class="capsule-item product-card" data-speed="2">
+                <div class="capsule-img">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&q=80&w=800" alt="Collection 01">
+                </div>
+                <div class="capsule-info">
+                    <span class="tag">Outerwear</span>
+                    <h3 class="price" style="display:none;">$2,400</h3> <h3>THE VOID COAT</h3>
+                    <span>Limited Edition</span>
+                </div>
+            </div>
+    
+            <div class="capsule-item product-card offset" data-speed="5">
+                <div class="capsule-img">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=800" alt="Collection 02">
+                </div>
+                <div class="capsule-info">
+                    <span class="tag">Tailoring</span>
+                    <h3 class="price" style="display:none;">$1,850</h3> <h3>ASYMMETRIC BLAZER</h3>
+                    <span>Archive Piece</span>
+                </div>
+            </div>
+        </div>
+        <div class="capsule-background-text">CAPSULE</div>
+    </section>
+
+    <section class="editorial-section" id="edit">
+        <div class="scrolling-text">
+            <h2 class="outline-text">ESSENCE — VOID — STRUCTURE — ETERNITY —</h2>
+        </div>
+        
+        <div class="editorial-container">
+            <div class="editorial-text-content">
+                <span class="label">Manifesto 01</span>
+                <h3>WE CREATE FOR THE UNSEEN.</h3>
+                <p>Our garments are not just fabric; they are architectural responses to the modern void. Hand-crafted in the shadows, delivered to the light.</p>
+                <div class="explore-link">
+                    <a href="#">Read the Manifesto</a>
+                    <div class="line"></div>
+                </div>
+            </div>
+            
+            <div class="editorial-visual">
+                <div class="floating-img">
+                    <img src="https://images.unsplash.com/photo-1506634572416-48cdfe530110?auto=format&fit=crop&q=80&w=800" alt="Detail Close-up">
+                    <div class="noise-texture"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sustainability-lab" id="sustainability">
+        <div class="lab-grid">
+            <div class="lab-info">
+                <span class="label">Circular Archive</span>
+                <h2>ETHOS 01: <br> PERMANENCE.</h2>
+                <p>We do not believe in seasons. We believe in eternity. Each garment is designed to exist beyond the void, crafted from regenerative fibers and deadstock silk.</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span>94%</span>
+                        <label>Bio-Based</label>
+                    </div>
+                    <div class="stat-item">
+                        <span>00</span>
+                        <label>Waste Policy</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lab-visual">
+                <div class="material-card">
+                    <img src="https://images.pexels.com/photos/5405607/pexels-photo-5405607.jpeg" alt="Material Texture">
+                    <div class="material-tag">Ref: SILK-09</div>
+                </div>
+                <div class="floating-text-circle">
+                    <svg viewBox="0 0 100 100">
+                        <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" />
+                        <text font-size="8">
+                            <textPath xlink:href="#circlePath">
+                                REGENERATIVE — CIRCULAR — ETERNAL —
+                            </textPath>
+                        </text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process-archive">
+        <div class="archive-header">
+            <span class="label">Evolution / 01</span>
+            <h2>THE MAKING OF THE VOID</h2>
+        </div>
+        
+        <div class="horizontal-scroll-container">
+            <div class="scroll-wrapper">
+                <div class="scroll-item">
+                    <span class="step">Phase 01</span>
+                    <img src="https://images.pexels.com/photos/7202791/pexels-photo-7202791.jpeg" alt="Sketch">
+                    <p>Digital deconstruction of classic silhouettes.</p>
+                </div>
+                <div class="scroll-item">
+                    <span class="step">Phase 02</span>
+                    <img src="https://images.pexels.com/photos/794063/pexels-photo-794063.jpeg" alt="Fabric">
+                    <p>Sourcing 400gsm regenerative Japanese cotton.</p>
+                </div>
+                <div class="scroll-item">
+                    <span class="step">Phase 03</span>
+                    <img src="https://images.pexels.com/photos/6906528/pexels-photo-6906528.jpeg" alt="Prototype">
+                    <p>Final sculptural refinement in the Paris atelier.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="video-showcase">
+        <div class="video-container">
+            <video autoplay muted loop playsinline class="bg-video">
+                <source src="https://assets.mixkit.co/videos/805/805-720.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay">
+                <div class="overlay-content">
+                    <span class="collection-tag">Winter / Autumn 2026</span>
+                    <h2 class="glitch-text" data-text="THE SILENCE">THE SILENCE</h2>
+                    <div class="play-trigger">
+                        <div class="circle"></div>
+                        <span>Watch Film</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="underground-footer">
+        <div class="footer-top">
+            <div class="footer-col">
+                <span class="label">Access</span>
+                <div class="newsletter-wrapper">
+                    <input type="email" placeholder="ENTER THE VOID (EMAIL)">
+                    <button type="submit"><i data-lucide="arrow-right"></i></button>
+                </div>
+            </div>
+            <div class="footer-col links">
+                <div class="link-group">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Shipping</a>
+                </div>
+                <div class="link-group">
+                    <a href="#">Instagram</a>
+                    <a href="#">Archive</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    
+        <div class="footer-bottom">
+            <h1 class="giant-logo">MAISON NOIRE</h1>
+            <div class="copyright-bar">
+                <span>&copy; 2026 — ALL RIGHTS RESERVED</span>
+                <span>PARIS / MARRAKECH</span>
+                <span>BUILT IN THE SHADOWS</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-drawer">
+            <div class="cart-header">
+                <h3>YOUR SELECTIONS ( <span id="cart-count">0</span> )</h3>
+                <div class="close-cart" id="closeCart">
+                    <i data-lucide="x"></i>
+                </div>
+            </div>
+    
+            <div class="cart-items" id="cartItems">
+                <div class="empty-msg">THE VOID IS EMPTY.</div>
+            </div>
+    
+            <div class="cart-footer">
+                <div class="total-row">
+                    <span>Total</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+                <button class="checkout-btn">Proceed to Secure Checkout</button>
+                <p class="footer-note">Compimentary carbon-neutral shipping on all archive pieces.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="search-overlay" id="searchOverlay">
+        <div class="close-search" id="closeSearch">
+            <i data-lucide="x"></i>
+        </div>
+        <div class="search-container">
+            <span class="label">Query the Void</span>
+            <input type="text" id="searchInput" placeholder="SEARCH ARCHIVE..." autocomplete="off">
+            <div class="search-results" id="searchResults">
+                </div>
+        </div>
+        <div class="search-footer">
+            <span>PRESS ESC TO CLOSE</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
